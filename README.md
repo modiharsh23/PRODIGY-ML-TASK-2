@@ -42,11 +42,11 @@ The K-means algorithm successfully identified 5 distinct customer segments:
 ## **How to Run**
 1.  Clone this repository to your local machine:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/modiharsh23/PRODIGY-ML-TASK-2.git
     ```
 2.  Navigate to the project directory:
     ```bash
-    cd <project-directory>
+    cd https://github.com/modiharsh23/PRODIGY-ML-TASK-2.git
     ```
 3.  Install the required libraries:
     ```bash
